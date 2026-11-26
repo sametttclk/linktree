@@ -4,7 +4,7 @@ Samet Çolak için özel tasarlanmış, modern, performanslı ve tek sayfalık L
 
 ## Bağlantılar
 
-1. **Portfolyo & Web Sitesi:** [https://sametttclk.github.io/sametcolak.github.io/](https://sametttclk.github.io/sametcolak.github.io/)
+1. **Portfolyo & Web Sitesi:** [https://sametttclk.github.io/portfolio/](https://sametttclk.github.io/portfolio/)
 2. **LinkedIn:** [https://www.linkedin.com/in/sametttclk](https://www.linkedin.com/in/sametttclk)
 3. **GitHub:** [https://github.com/sametttclk](https://github.com/sametttclk)
 4. **Medium:** [https://medium.com/@sametcolakcmbm](https://medium.com/@sametcolakcmbm)
