@@ -1,7 +1,7 @@
 <div align="center">
 
 # Samet Çolak — Digital Hub & Linktree
-**Software Engineer & Backend Developer • Personal Link-in-Bio Showcase**
+**Software Engineer | Backend, Defense C2/Simulation & AI Systems • Personal Link-in-Bio Showcase**
 
 An ultra-lightweight, high-performance, and cosmic-themed digital business card consolidating all professional profiles and portfolios in one place.
 
@@ -67,12 +67,12 @@ Reponun modüler, hafif ve bakımı kolay dosya yapısı:
 
 | Platform | Başlık / Açıklama | Bağlantı Adresi | Durum |
 | :--- | :--- | :--- | :---: |
-| 🌐 **Portfolio** | Portfolyo & Kişisel Web Sitem | [sametttclk.github.io/portfolio](https://sametttclk.github.io/portfolio/) | `Canlı` |
+| 🌐 **Portfolio** | Portfolyo & Kişisel Web Sitem | [sametttclk.github.io](https://sametttclk.github.io/) | `Canlı` |
 | 💼 **LinkedIn** | Profesyonel Ağ & Bağlantı | [linkedin.com/in/sametttclk](https://www.linkedin.com/in/sametttclk) | `Aktif` |
 | 🐙 **GitHub** | Açık Kaynak Projeler & Kodlar | [github.com/sametttclk](https://github.com/sametttclk) | `Aktif` |
 | ✍️ **Medium** | Teknik Makaleler & Yazılar | [medium.com/@sametcolakcmbm](https://medium.com/@sametcolakcmbm) | `Aktif` |
 | 🎥 **YouTube** | Yazılım & Teknoloji Videoları | [youtube.com/@sametcolak4392](https://www.youtube.com/@sametcolak4392) | `Aktif` |
-| ✉️ **E-Posta** | Doğrudan İletişim | [sametcolakcmbm@gmail.com](mailto:sametcolakcmbm@gmail.com) | `Aktif` |
+| ✉️ **E-Posta** | Doğrudan İletişim (Gmail Web / Panoya Kopyalama) | [sametcolakcmbm@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=sametcolakcmbm@gmail.com) | `Aktif` |
 
 ---
 

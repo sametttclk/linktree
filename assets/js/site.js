@@ -13,7 +13,12 @@
   const paintLang = () => {
     if (!langBtn) return;
     const isTr = root.lang === 'tr';
-    langBtn.textContent = isTr ? 'EN' : 'TR';
+    const label = langBtn.querySelector('span');
+    if (label) {
+      label.textContent = isTr ? 'EN' : 'TR';
+    } else {
+      langBtn.textContent = isTr ? 'EN' : 'TR';
+    }
     langBtn.setAttribute('aria-label', isTr ? 'Switch to English' : 'Türkçeye geç');
     if (titles[root.lang]) document.title = titles[root.lang];
   };
@@ -26,6 +31,73 @@
     });
     paintLang();
   }
+
+  // Copy email to clipboard + bilingual Toast notification
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+
+  const copyToClipboard = async (text) => {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (e) {
+        // Fallback below
+      }
+    }
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.top = '-9999px';
+    textarea.style.left = '-9999px';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.focus();
+    textarea.select();
+    let copied = false;
+    try {
+      copied = document.execCommand('copy');
+    } catch (e) {
+      copied = false;
+    }
+    document.body.removeChild(textarea);
+    return copied;
+  };
+
+  const hideToast = () => {
+    if (toastEl) toastEl.classList.remove('show');
+  };
+
+  const scheduleHideToast = (delay = 5000) => {
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(hideToast, delay);
+  };
+
+  const showToast = () => {
+    if (!toastEl) return;
+    toastEl.classList.add('show');
+    scheduleHideToast(5000);
+  };
+
+  if (toastEl) {
+    toastEl.addEventListener('mouseenter', () => clearTimeout(toastTimer));
+    toastEl.addEventListener('mouseleave', () => scheduleHideToast(2500));
+    toastEl.addEventListener('focusin', () => clearTimeout(toastTimer));
+    toastEl.addEventListener('focusout', () => scheduleHideToast(2500));
+  }
+
+  document.querySelectorAll('[data-copy-email]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const email = link.getAttribute('data-copy-email');
+      if (!email) return;
+      copyToClipboard(email).finally(() => {
+        showToast();
+      });
+    });
+  });
 
   // Cinematic Background Starfield
   const bgEl = document.getElementById('bg');
